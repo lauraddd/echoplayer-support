@@ -5,73 +5,179 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Support - Echo Player</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background: radial-gradient(circle at top right, #1e293b, #0f172a);
+            /* 深度还原图片中的暗色调径向渐变 */
+            background: radial-gradient(circle at 50% 30%, #0f1c35 0%, #020617 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 20px;
         }
-        .glass-card {
+
+        .glass-container {
+            /* 调整透明度和模糊度，还原磨砂质感 */
             background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            /* 更细致的边框 */
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 28px;
+            width: 100%;
+            max-width: 520px;
+            padding: 80px 45px 45px 45px;
+            position: relative;
+            /* 柔和的大阴影 */
+            box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.7);
+            margin-top: 40px;
         }
-        .accent-gradient {
-            background: linear-gradient(135deg, #60a5fa 0%, #a855f7 100%);
+
+        .logo-wrapper {
+            position: absolute;
+            top: -85px;
+            left: 50%;
+            transform: translateX(-50%);
+            /* 给图标增加一点发光感 */
+            filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.5));
+            width: 170px;
+            height: 170px;
+            z-index: 10;
+        }
+
+        .contact-link {
+            color: #3b82f6;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            border-bottom: 1.5px solid transparent;
+        }
+
+        .contact-link:hover {
+            color: #60a5fa;
+            border-bottom-color: #3b82f6;
+            transform: translateY(-1px);
+        }
+
+        .disclaimer-box {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 20px;
+            margin-top: 35px;
+        }
+
+        /* 底部版权信息微调 */
+        footer p {
+            color: rgba(255, 255, 255, 0.3);
+            letter-spacing: 0.05em;
         }
     </style>
 </head>
-<body class="min-h-screen text-slate-200 flex flex-col items-center justify-center p-6">
+<body>
 
-    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-64 accent-gradient opacity-10 blur-[120px] -z-10"></div>
+    <div class="glass-container text-center">
+        <div class="logo-wrapper">
+            <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <style>
+                        .st0 { stroke: url(#linear-gradient12); }
+                        .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16 { fill: none; stroke-linecap: round; stroke-width: 40px; }
+                        .st1 { stroke: url(#linear-gradient13); }
+                        .st2 { stroke: url(#linear-gradient11); }
+                        .st3 { stroke: url(#linear-gradient16); }
+                        .st4 { stroke: url(#linear-gradient10); }
+                        .st5 { stroke: url(#linear-gradient2); stroke-linejoin: round;}
+                        .st6 { stroke: url(#linear-gradient1); stroke-linejoin: round;}
+                        .st7 { stroke: url(#linear-gradient4); stroke-linejoin: round;}
+                        .st8 { stroke: url(#linear-gradient5); stroke-linejoin: round;}
+                        .st9 { stroke: url(#linear-gradient3); stroke-linejoin: round;}
+                        .st10 { stroke: url(#linear-gradient6); stroke-linejoin: round;}
+                        .st11 { stroke: url(#linear-gradient8); stroke-linejoin: round;}
+                        .st12 { stroke: url(#linear-gradient7); stroke-linejoin: round;}
+                        .st13 { stroke: url(#linear-gradient9); }
+                        .st17 { fill: #ff0000; stroke: #d40000; stroke-width: 4px; stroke-linejoin: round;}
+                        .st14 { stroke: url(#linear-gradient14); stroke-linejoin: round;}
+                        .st15 { stroke: url(#linear-gradient15); stroke-linejoin: round;}
+                        .st16 { stroke: url(#linear-gradient); stroke-linejoin: round;}
+                        .st18 { fill: #fff; font-family: Arial-BoldMT, Arial; font-size: 56.2px; font-weight: 700; isolation: isolate; }
+                    </style>
+                    <linearGradient id="linear-gradient" x1="-119.7" y1="398" x2="730.4" y2="1011.2" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient1" x1="-7.6" y1="489.6" x2="632.2" y2="951.1" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient2" x1="200" y1="291.9" x2="757" y2="693.7" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient3" x1="817.8" y1="522.4" x2="817.8" y2="522.4" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient4" x1="-9.2" y1="11" x2="906.5" y2="671.4" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient5" x1="94.1" y1="95.4" x2="799.7" y2="604.4" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient6" x1="142.4" y1="169.2" x2="554.8" y2="466.6" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient7" x1="182.4" y1="157.7" x2="571.6" y2="438.5" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient8" x1="160.8" y1="124.2" x2="700.9" y2="513.8" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient9" x1="-31.8" y1="392.1" x2="929" y2="1085.2" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient10" x1="45.8" y1="407.5" x2="598.4" y2="806.1" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient11" x1="44.7" y1="366.1" x2="724" y2="856.1" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient12" x1="83.2" y1="353.3" x2="722.6" y2="814.5" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient13" x1="74.1" y1="306.1" x2="819.8" y2="844.1" gradientTransform="translate(0 1024) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient14" x1="540.7" y1="410.2" x2="540.7" y2="410.2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f6fe5"/><stop offset="1" stop-color="#7edbff"/></linearGradient>
+                    <linearGradient id="linear-gradient15" x1="208.1" y1="314" x2="723.9" y2="686" gradientTransform="translate(0 1024) scale(1 -1)" xlink:href="#linear-gradient14"/>
+                    <linearGradient id="linear-gradient16" x1="108.9" y1="361.9" x2="637.6" y2="743.2" gradientTransform="translate(419 1024) rotate(-180) scale(0 1)" xlink:href="#linear-gradient7"/>
+                </defs>
+                <g>
+                    <path class="st16" d="M270.3,297.7c26.4-19.3,103.2-23.4,138.3-5.8"/>
+                    <path class="st6" d="M267.9,297.7c14.1,10.5,27.3,17.1,38.7,48.1"/>
+                </g>
+                <path class="st5" d="M331.8,412.9c91.3-94.9,206.7-133.6,313.5-98.4,55.1,19.3,94.7,58,110.2,100.2,6,17.6,13.8,24.6,34.4,31.6,15.5,5.3,31,14.1,44.8,21.1,10.3,5.3,15.5,17.6,11.2,28.1-4.3,10.5-16.4,14.1-33.6,14.1-36.2,0-82.7,8.8-132.6,26.4"/>
+                <g>
+                    <path class="st7" d="M617.5,526.4c-16.1,46.1-47.9,121.5-117.8,148.3"/>
+                    <path class="st8" d="M496.9,674.6c16.9-27.9,22-58.8,22-89"/>
+                </g>
+                <path class="st10" d="M320.8,814.6c-7.8-15.2-18.8-41.6-20.5-76-2.1-44.7,22.4-97.6,27.3-105.8"/>
+                <path class="st12" d="M256.6,700.3c7.1,50.1,41.6,112,90.5,159.6"/>
+                <path class="st11" d="M347.1,857.9c-8.5-9.9-20.6-31.4-19.3-67.8.6-16.7,9.1-59.1,19.3-78.8,27-52.1,58.9-84.1,82.8-97.1"/>
+                <line class="st13" x1="114.3" y1="504.9" x2="114.3" y2="548"/>
+                <line class="st4" x1="170.6" y1="473.3" x2="170.6" y2="579.6"/>
+                <line class="st2" x1="226.9" y1="418.8" x2="226.9" y2="634.1"/>
+                <line class="st0" x1="283.1" y1="472.2" x2="283.1" y2="580.7"/>
+                <line class="st1" x1="339.4" y1="501.5" x2="339.4" y2="551.4"/>
+                <path class="st15" d="M443.1,477.4c25.7-20.2,50-32.1,67.2-39.2,12.4-5.1,52.6-20.5,107.4-20.5s62.3,6,71.5,8.6l-14.4-8.8c-13.9,2.9-17.1,2.9-17.3,2.4-5.3-.3-7.6-1.4-8-2.9-1.1-4,14.6-17,27.8-11.1,7.2,3.2,11.9,11.3,11.9,20.3"/>
+                <line class="st3" x1="391.2" y1="518.7" x2="391.2" y2="534.2"/>
+                <g>
+                    <path class="st17" d="M600.5,150.2h274.2c32.5,0,59.8,27.2,59.8,59.8v21.1c0,32.5-27.2,59.8-59.8,59.8h-203.9l-65,40.4c-6.2,3.5-13.2-2.6-9.7-9.7l18.5-30.8h-14.1c-32.5,0-59.8-27.2-59.8-59.8v-21.1c0-32.5,27.2-59.8,59.8-59.8Z"/>
+                    <text class="st18" transform="translate(604 233.6)">AI Caption</text>
+                </g>
+            </svg>
+        </div>
 
-    <main class="w-full max-w-2xl glass-card rounded-3xl p-8 md:p-12 shadow-2xl">
-        <header class="text-center mb-10">
-            <div class="inline-block p-4 rounded-2xl bg-white/5 mb-6">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-            </div>
-            <h1 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-400">
-                Echo Player Support
-            </h1>
-            <p class="mt-4 text-slate-400 text-lg leading-relaxed">
-                Echo Player is a streaming player with AI captions <br class="hidden md:block"> for video and audio streams.
+        <h1 class="text-3xl font-bold text-white mb-6 tracking-tight">Echo Player Support</h1>
+        
+        <p class="text-slate-300 text-base leading-relaxed mb-10">
+            Echo Player is a streaming player with AI captions <br class="hidden md:block"> for video and audio streams.
+        </p>
+
+        <div class="text-left space-y-4">
+            <h2 class="text-lg font-semibold text-white">Contact Us</h2>
+            <p class="text-slate-400 text-sm leading-relaxed">
+                If you have any questions, feedback, or need help using the app, please contact us at:
             </p>
-        </header>
+            <a href="mailto:Laura_1024@163.com" class="contact-link text-l font-medium">
+                Laura_1024@163.com
+            </a>
+        </div>
 
-        <section class="space-y-6">
-            <div class="p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition-colors duration-300 group">
-                <h2 class="text-sm font-semibold uppercase tracking-widest text-slate-500 mb-2">Contact Us</h2>
-                <p class="text-slate-300 mb-4">If you have any questions, feedback, or need help using the app, please contact us at:</p>
-                <a href="mailto:laura_1024@163.com" class="text-xl font-medium text-blue-400 hover:text-blue-300 transition-colors flex items-center gap-2">
-                    laura_1024@163.com
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 opacity-0 group-hover:opacity-100 transition-opacity" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                    </svg>
-                </a>
-            </div>
+        <div class="disclaimer-box text-left">
+            <p class="text-slate-400 text-xs leading-relaxed opacity-90">
+                <span class="text-slate-300 font-semibold block mb-1">⚠️ Notice:</span>
+                Echo Player does not provide or host any IPTV or streaming content. Users must import their own M3U playlists.
+            </p>
+        </div>
 
-            <div class="p-6 rounded-2xl border border-amber-500/20 bg-amber-500/5">
-                <div class="flex items-start gap-4">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    <p class="text-sm text-slate-400 leading-relaxed">
-                        <strong class="text-slate-200 block mb-1">Disclaimer:</strong>
-                        Echo Player does not provide or host any IPTV or streaming content. Users must import their own M3U playlists to use the service.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <footer class="mt-12 pt-8 border-t border-white/10 text-center">
-            <p class="text-xs text-slate-500">
-                &copy; 2026 Echo Player. All rights reserved.
+        <footer class="mt-12 pt-8 border-t border-white/5">
+            <p class="text-[10px] uppercase tracking-widest">
+                © 2026 Echo Player. All rights reserved.
             </p>
         </footer>
-    </main>
+    </div>
 
 </body>
 </html>
